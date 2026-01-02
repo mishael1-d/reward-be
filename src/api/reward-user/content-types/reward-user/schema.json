@@ -1,0 +1,36 @@
+{
+  "kind": "collectionType",
+  "collectionName": "reward_users",
+  "info": {
+    "singularName": "reward-user",
+    "pluralName": "reward-users",
+    "displayName": "Reward user"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "gender": {
+      "type": "string"
+    },
+    "city": {
+      "type": "string"
+    },
+    "state": {
+      "type": "string"
+    },
+    "points": {
+      "type": "integer"
+    },
+    "tpoints": {
+      "type": "integer"
+    }
+  }
+}
